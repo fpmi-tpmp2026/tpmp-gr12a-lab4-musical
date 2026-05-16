@@ -107,7 +107,7 @@ project/
 ## Repositories
 
 - **Документация, UML, Kanban:**  
-  `https://github.com/Vikille/tpmp-gr12a-lab4-music-wiki` [(github.com in Bing)](https://www.bing.com/search?q="https%3A%2F%2Fgithub.com%2FVikille%2Ftpmp-gr12a-lab4-music-wiki")
+  [https://github.com/Vikille/tpmp-gr12a-lab4-music-wiki](https://github.com/fpmi-tpmp2026/tpmp-gr12a-lab4-musical/wiki)
 
 - **Исходный код и CI/CD:**  
   [https://github.com/Vikille/tpmp-gr12a-lab4-music](https://github.com/Vikille/tpmp-gr12a-lab4-music)
